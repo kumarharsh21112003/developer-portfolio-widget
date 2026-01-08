@@ -1,0 +1,21 @@
+{
+  "name": "developer-portfolio-widget",
+  "version": "1.0.0",
+  "description": "A customizable developer portfolio widget built with JavaScript, PHP, and CSS for WordPress sites",
+  "main": "index.js",
+  "keywords": [
+    "wordpress",
+    "widget",
+    "portfolio",
+    "developer",
+    "javascript",
+    "php",
+    "css"
+  ],
+  "author": "Kumar Harsh",
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kumarharsh21112003/developer-portfolio-widget"
+  }
+}

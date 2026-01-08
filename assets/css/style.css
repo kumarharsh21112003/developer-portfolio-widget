@@ -1,0 +1,209 @@
+/**
+ * Developer Portfolio Widget - Styles
+ * 
+ * @package Developer_Portfolio_Widget
+ * @version 1.0.0
+ */
+
+/* CSS Variables for theming */
+:root {
+  --dpw-primary: #0073aa;
+  --dpw-secondary: #23282d;
+  --dpw-accent: #00a0d2;
+  --dpw-text: #1e1e1e;
+  --dpw-text-light: #757575;
+  --dpw-bg: #ffffff;
+  --dpw-border: #e2e4e7;
+  --dpw-shadow: rgba(0, 0, 0, 0.1);
+  --dpw-radius: 12px;
+  --dpw-transition: all 0.3s ease;
+}
+
+/* Container */
+.dpw-container {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, sans-serif;
+  max-width: 360px;
+  background: var(--dpw-bg);
+  border-radius: var(--dpw-radius);
+  box-shadow: 0 4px 20px var(--dpw-shadow);
+  padding: 24px;
+  transition: var(--dpw-transition);
+}
+
+.dpw-container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px var(--dpw-shadow);
+}
+
+/* Dark Theme */
+.dpw-dark {
+  --dpw-bg: #1e1e1e;
+  --dpw-text: #ffffff;
+  --dpw-text-light: #a0a0a0;
+  --dpw-border: #333333;
+  --dpw-shadow: rgba(0, 0, 0, 0.3);
+}
+
+/* Header */
+.dpw-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.dpw-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid var(--dpw-accent);
+  flex-shrink: 0;
+}
+
+.dpw-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dpw-info {
+  flex: 1;
+}
+
+.dpw-name {
+  margin: 0 0 4px 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--dpw-text);
+}
+
+.dpw-title {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--dpw-text-light);
+}
+
+/* Skills */
+.dpw-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.dpw-skill-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background: linear-gradient(135deg, var(--dpw-primary), var(--dpw-accent));
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 20px;
+  transition: var(--dpw-transition);
+}
+
+.dpw-skill-tag:hover {
+  transform: scale(1.05);
+}
+
+/* Stats */
+.dpw-stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 16px 0;
+  border-top: 1px solid var(--dpw-border);
+  border-bottom: 1px solid var(--dpw-border);
+  margin-bottom: 20px;
+}
+
+.dpw-stat {
+  text-align: center;
+}
+
+.dpw-stat-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dpw-text);
+}
+
+.dpw-stat-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--dpw-text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Links */
+.dpw-links {
+  display: flex;
+  gap: 12px;
+}
+
+.dpw-link {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: var(--dpw-transition);
+}
+
+.dpw-github {
+  background: #24292e;
+  color: #ffffff;
+}
+
+.dpw-github:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.dpw-linkedin {
+  background: #0077b5;
+  color: #ffffff;
+}
+
+.dpw-linkedin:hover {
+  background: #005885;
+  color: #ffffff;
+}
+
+/* Loading Animation */
+.dpw-loading .dpw-stat-value {
+  animation: dpw-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes dpw-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .dpw-container {
+    padding: 16px;
+  }
+
+  .dpw-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .dpw-links {
+    flex-direction: column;
+  }
+}
